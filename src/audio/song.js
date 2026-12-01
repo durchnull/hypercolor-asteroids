@@ -30,6 +30,16 @@
     duckUntil = Math.max(duckUntil, A.audio.currentTime + seconds);
   };
 
+  /**
+   * Stop the band outright for `seconds`, or until called again: unlike
+   * duck(), the last call wins, so hush(0) brings them straight back.
+   */
+  let hushUntil = 0;
+  A.hush = function hush(seconds) {
+    if (!A.audio) return;
+    hushUntil = A.audio.currentTime + seconds;
+  };
+
   function scheduleStep(t) {
     const playing = A.isRunning();
     if (playing !== onStage) {
@@ -86,6 +96,7 @@
       : 0.24;
     target *= tone.level;
     if (A.audio.currentTime < duckUntil) target *= 0.22;
+    if (A.audio.currentTime < hushUntil) target = 0;
     A.musicBus.gain.setTargetAtTime(target, A.audio.currentTime, 0.09);
 
     // a backgrounded tab throttles the timer; resync rather than dumping
