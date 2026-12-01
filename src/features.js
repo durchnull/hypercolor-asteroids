@@ -91,4 +91,5 @@ ASTEROIDS.MODULES = [
   "./events/felix2072.js",
   "./events/kai-koenig.js",
   "./events/malte-buttjer.js",
+  "./events/philip-wagner.js",
 ];
