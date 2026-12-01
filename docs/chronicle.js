@@ -34,10 +34,11 @@
     { rank: "10", pilot: "David Friedrich", score: "15170", wave: "4", time: "4:16", hits: "19%", line: "Three house traps walked through, and then PINCER took the last two ships at wave 4." },
     { rank: "11", pilot: "felix2072", score: "14980", wave: "4", time: "3:41", hits: "17%", line: "Four ambushes walked through clear, six kraken dead, and wave 4 finished it with three deaths." },
     { rank: "12", pilot: "David Friedrich", score: "13810", wave: "4", time: "3:47", hits: "24%", line: "Longest flurry on the board, four ambushes flown clear, and then wave 4 with the bomb still in the rack." },
-    { rank: "13", pilot: "GUEST", score: "11450", wave: "3", time: "4:06", hits: "20%", line: "Nine seconds on the throttle in four minutes, sixteen grapple throws, and two of three ships lost inside house traps by wave 3." },
-    { rank: "14", pilot: "David Friedrich", score: "10100", wave: "4", time: "2:19", hits: "25%", line: "Sharpest aim and fastest scoring on the board, two house traps walked through at wave 3, and LIVE CIRCUIT took the last two ships at wave 4." },
-    { rank: "15", pilot: "Malte Buttjer", score: "4680", wave: "2", time: "1:32", hits: "12%", line: "Two kraken in two shots, 26 rocks to the bomb, and DEBRIS FIELD took the last of it." },
-    { rank: "16", pilot: "Malte Buttjer", score: "3380", wave: "2", time: "2:20", hits: "11%", line: "Three kraken down and both bombs gone by wave two, with a wingmate who never left the spot they spawned on." },
-    { rank: "17", pilot: "David Friedrich", score: "0", wave: "1", time: "0:16", hits: "—", line: "Three ships in sixteen seconds without the trigger ever being pressed." },
+    { rank: "13", pilot: "GUEST", score: "11960", wave: "4", time: "4:30", hits: "14%", line: "Four ambushes flown clear, eighteen grapple throws, and wave 4 finished it with ordinary rocks and one bomb spent." },
+    { rank: "14", pilot: "GUEST", score: "11450", wave: "3", time: "4:06", hits: "20%", line: "Nine seconds on the throttle in four minutes, sixteen grapple throws, and two of three ships lost inside house traps by wave 3." },
+    { rank: "15", pilot: "David Friedrich", score: "10100", wave: "4", time: "2:19", hits: "25%", line: "Sharpest aim and fastest scoring on the board, two house traps walked through at wave 3, and LIVE CIRCUIT took the last two ships at wave 4." },
+    { rank: "16", pilot: "Malte Buttjer", score: "4680", wave: "2", time: "1:32", hits: "12%", line: "Two kraken in two shots, 26 rocks to the bomb, and DEBRIS FIELD took the last of it." },
+    { rank: "17", pilot: "Malte Buttjer", score: "3380", wave: "2", time: "2:20", hits: "11%", line: "Three kraken down and both bombs gone by wave two, with a wingmate who never left the spot they spawned on." },
+    { rank: "18", pilot: "David Friedrich", score: "0", wave: "1", time: "0:16", hits: "—", line: "Three ships in sixteen seconds without the trigger ever being pressed." },
   ];
 })(ASTEROIDS);
