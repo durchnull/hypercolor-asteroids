@@ -1,8 +1,8 @@
 # HYPERCOLOR ASTEROIDS
 
 ![pilots: 5](media/badges/pilots.svg)
-![events armed: 9](media/badges/events.svg)
-![versions: 51](media/badges/versions.svg)
+![events armed: 10](media/badges/events.svg)
+![versions: 52](media/badges/versions.svg)
 ![flights: 19 taped](media/badges/flights.svg)
 ![golden rules: 17](media/badges/rules.svg)
 ![licence: MIT](media/badges/licence.svg)

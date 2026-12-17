@@ -6,10 +6,10 @@
 (function (A) {
   "use strict";
   A.CHRONICLE = {
-    versions: 51,
-    latest: { v: 51, pilot: "felix2072", date: "19 September 2026", line: "Catch the third crate and the field owes you exactly one save." },
+    versions: 52,
+    latest: { v: 52, pilot: "Philip Wagner", date: "01 December 2026", line: "When the music stops, so does everything else, and it is not a pause." },
     plates: [
-      { v: 51, alt: "", line: "Catch the third crate and the field owes you exactly one save." },
+      { v: 52, alt: "", line: "When the music stops, so does everything else, and it is not a pause." },
       { v: 50, file: "9296579d.jpg", alt: "Something in a cage is drifting past, and the picture on it is a key.", line: "Something in a cage is drifting past, and the picture on it is a key." },
       { v: 49, file: "34d229c1.jpg", alt: "Kai put a hole in the field and drew the line you should not cross around it.", line: "Kai put a hole in the field and drew the line you should not cross around it." },
       { v: 48, file: "0e17dd8d.jpg", alt: "The bomb moved next to your thumb, and so did the trigger.", line: "The bomb moved next to your thumb, and so did the trigger." },
@@ -19,6 +19,7 @@
       "Kai Koenig": 4,
       "Malte Buttjer": 3,
       "felix2072": 3,
+      "Philip Wagner": 1,
     }
   };
   A.BOARD = [
