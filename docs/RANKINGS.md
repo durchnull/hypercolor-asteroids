@@ -24,26 +24,37 @@ same evening being read out twice. Neither one buys a landing.
 | 2 | Kai Koenig | 32880 | 10 | 8:21 | 26% | Wave 10 without an ambush fired, 27 kraken dead, a flurry of 31 and the sharpest aim on the board, from a ship that barely used its engine. |
 | 3 | David Friedrich | 27750 | 12 | 7:30 | 17% | Two seats to wave 12, 26 kraken dead, fourteen bombs spent, and UNDERTOW took one at wave 10 before ordinary rocks finished it. |
 | 4 | felix2072 | 27430 | 8 | 6:45 | 18% | 20 kraken dead, three bombs spent, and plain rocks finished it at wave 8. |
-| 5 | felix2072 | 22490 | 8 | 5:02 | 15% | Four ambushes flown clear, THE SWITCH taking a ship at wave 6, and plain rocks finished it at wave 8. |
-| 6 | David Friedrich | 21970 | 6 | 5:28 | 22% | All three ships lost inside ambushes, METEOR SHOWER taking two of them — wave 2, and then wave 6, which ended it. |
-| 7 | David Friedrich | 21880 | 5 | 6:18 | 19% | Six ambushes walked through, fourteen kraken dead, and then PINCER again — same trap, one wave later. |
-| 8 | David Friedrich | 20850 | 6 | 4:55 | 23% | METEOR SHOWER took one at wave 2, then six ambushes in a row flown clear, and wave 6 finished it with the bomb rack empty. |
-| 9 | David Friedrich | 16530 | 4 | 4:42 | 17% | Eleven kraken dead, seventeen close shaves, and the bomb still in the rack at the end. |
-| 10 | David Friedrich | 15170 | 4 | 4:16 | 19% | Three house traps walked through, and then PINCER took the last two ships at wave 4. |
-| 11 | felix2072 | 14980 | 4 | 3:41 | 17% | Four ambushes walked through clear, six kraken dead, and wave 4 finished it with three deaths. |
-| 12 | David Friedrich | 13810 | 4 | 3:47 | 24% | Longest flurry on the board, four ambushes flown clear, and then wave 4 with the bomb still in the rack. |
-| 13 | GUEST | 11960 | 4 | 4:30 | 14% | Four ambushes flown clear, eighteen grapple throws, and wave 4 finished it with ordinary rocks and one bomb spent. |
-| 14 | GUEST | 11450 | 3 | 4:06 | 20% | Nine seconds on the throttle in four minutes, sixteen grapple throws, and two of three ships lost inside house traps by wave 3. |
-| 15 | David Friedrich | 10100 | 4 | 2:19 | 25% | Sharpest aim and fastest scoring on the board, two house traps walked through at wave 3, and LIVE CIRCUIT took the last two ships at wave 4. |
-| 16 | Malte Buttjer | 4680 | 2 | 1:32 | 12% | Two kraken in two shots, 26 rocks to the bomb, and DEBRIS FIELD took the last of it. |
-| 17 | Malte Buttjer | 3380 | 2 | 2:20 | 11% | Three kraken down and both bombs gone by wave two, with a wingmate who never left the spot they spawned on. |
-| 18 | David Friedrich | 0 | 1 | 0:16 | — | Three ships in sixteen seconds without the trigger ever being pressed. |
+| 5 | Philip Wagner | 23892 | 6 | 6:42 | 16% | Six waves without a single ambush fired, sixteen kraken dead, and wave 6 finished it with the bomb still in the rack. |
+| 6 | felix2072 | 22490 | 8 | 5:02 | 15% | Four ambushes flown clear, THE SWITCH taking a ship at wave 6, and plain rocks finished it at wave 8. |
+| 7 | David Friedrich | 21970 | 6 | 5:28 | 22% | All three ships lost inside ambushes, METEOR SHOWER taking two of them — wave 2, and then wave 6, which ended it. |
+| 8 | David Friedrich | 21880 | 5 | 6:18 | 19% | Six ambushes walked through, fourteen kraken dead, and then PINCER again — same trap, one wave later. |
+| 9 | David Friedrich | 20850 | 6 | 4:55 | 23% | METEOR SHOWER took one at wave 2, then six ambushes in a row flown clear, and wave 6 finished it with the bomb rack empty. |
+| 10 | David Friedrich | 16530 | 4 | 4:42 | 17% | Eleven kraken dead, seventeen close shaves, and the bomb still in the rack at the end. |
+| 11 | David Friedrich | 15170 | 4 | 4:16 | 19% | Three house traps walked through, and then PINCER took the last two ships at wave 4. |
+| 12 | felix2072 | 14980 | 4 | 3:41 | 17% | Four ambushes walked through clear, six kraken dead, and wave 4 finished it with three deaths. |
+| 13 | David Friedrich | 13810 | 4 | 3:47 | 24% | Longest flurry on the board, four ambushes flown clear, and then wave 4 with the bomb still in the rack. |
+| 14 | GUEST | 11960 | 4 | 4:30 | 14% | Four ambushes flown clear, eighteen grapple throws, and wave 4 finished it with ordinary rocks and one bomb spent. |
+| 15 | GUEST | 11450 | 3 | 4:06 | 20% | Nine seconds on the throttle in four minutes, sixteen grapple throws, and two of three ships lost inside house traps by wave 3. |
+| 16 | David Friedrich | 10100 | 4 | 2:19 | 25% | Sharpest aim and fastest scoring on the board, two house traps walked through at wave 3, and LIVE CIRCUIT took the last two ships at wave 4. |
+| 17 | Malte Buttjer | 4680 | 2 | 1:32 | 12% | Two kraken in two shots, 26 rocks to the bomb, and DEBRIS FIELD took the last of it. |
+| 18 | Malte Buttjer | 3380 | 2 | 2:20 | 11% | Three kraken down and both bombs gone by wave two, with a wingmate who never left the spot they spawned on. |
+| 19 | David Friedrich | 0 | 1 | 0:16 | — | Three ships in sixteen seconds without the trigger ever being pressed. |
 
 ## THE FLIGHT LOG
 
 Newest first. One line per tape, so the same evening is readable as an evening.
 
 <!-- log -->
+**2026-12-01 · Philip Wagner · 23892 · wave 6 · 6:42** — 1396 shots for 224
+rocks (35 large, 65 medium, 124 small), 16 percent accuracy, and a flurry of
+27. 3565 points a minute. The bomb never came out. Kraken: 41 hits, 16 killed.
+Fourteen grapple throws, 17.8 klicks flown, topping out at 245, with 75 seconds
+of that on the throttle. Five close shaves, three deaths. No ambush fired in
+six waves and nearly seven minutes, the second quiet tape on the board after
+Kai Koenig's wave 10; wave 6 finished it with ordinary rocks. The first tape flown
+from Philip Wagner's own locked seat, 11932 over the GUEST tape from the same
+evening.
+<!-- crc c1c2f334 -->
 **2026-12-01 · GUEST · 11960 · wave 4 · 4:30** — 838 shots for 120 rocks (14
 large, 30 medium, 76 small), 14 percent accuracy, and a flurry of 31 — level
 with the longest on the board. 2656 points a minute. The bomb came out once and
